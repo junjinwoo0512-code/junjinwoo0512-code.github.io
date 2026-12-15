@@ -31,7 +31,7 @@ pin: true
 | 위협 모델링 | 자산·위협 주체·STRIDE 시나리오 15개, "막지 않기로 한 결정"까지 근거와 함께 기록 | [위협 모델부터 세웠다](/posts/threat-model-supply-chain/) |
 | 비밀값 보호 | 토큰을 URL 대신 헤더로, 판정 감사 로그와 로그 보호, 커밋 전 비밀값 검사(0바이트 사건) | [비밀값이 새는 길을 하나씩 막았다](/posts/secret-leak-paths/) |
 | 공급망 보안 | 해시 잠금 설치, 취약점 검사, 슬롭스쿼팅 대비, `.pth` 점검과 사고 대응 순서 | [위협 모델부터 세웠다](/posts/threat-model-supply-chain/) · [보안 운영 규칙](/posts/security-operations/) |
-| 무결성 설계 | 주문 전 리스크 검문소(승인서는 변경·복제 불가), 해시 사슬로 위변조를 드러내는 장부, 줄바꿈이 달라도 같은 설정 해시, 매주 외부 증거 루틴과 push 보호 현황 | [주문 전 검문소](/posts/risk-guardrail-checkpoint/) · [위변조를 드러내는 가상 장부](/posts/tamper-evident-ledger/) · [줄바꿈 한 글자가 해시를 바꾼다](/posts/config-hash-and-ended-tickers/) · [장부가 실제로 3주 돌았다](/posts/ledger-first-weeks/) |
+| 무결성 설계 | 주문 전 리스크 검문소(승인서는 변경·복제 불가), 해시 사슬로 위변조를 드러내는 장부, 줄바꿈이 달라도 같은 설정 해시, 매주 외부 증거 루틴과 push 보호 현황, 판단 기록 앞에서 멈추는 주간 절차 자동화 | [주문 전 검문소](/posts/risk-guardrail-checkpoint/) · [위변조를 드러내는 가상 장부](/posts/tamper-evident-ledger/) · [줄바꿈 한 글자가 해시를 바꾼다](/posts/config-hash-and-ended-tickers/) · [장부가 실제로 3주 돌았다](/posts/ledger-first-weeks/) · [주간 절차 자동화](/posts/weekly-automation-boundary/) |
 | 검증과 재현성 | 고정본과 동치 테스트, 일부러 망가뜨려 보는 테스트, 사전 등록과 실패 기록, 측정 오류 정정, 12개월 관찰 계획의 사전 등록 | [결과가 같다는 증명](/posts/engine-equivalence-proof/) · [실험을 먼저 등록하고](/posts/preregistration-and-failure/) · [측정을 고쳤더니](/posts/fix-the-measurement/) · [관찰 전에 계획을 등록했다](/posts/baseline-preregistration/) |
 
 ## 처음 오셨다면 이 세 편을 추천합니다
